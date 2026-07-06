@@ -1,0 +1,1 @@
+impdp system/password@XE schemas=COURTCASEMANAGEMENT directory=DATA_PUMP_DIR dumpfile=CourtCaseManagement.dmp logfile=restore.log

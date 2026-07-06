@@ -1,0 +1,1 @@
+expdp system/password@XE schemas=COURTCASEMANAGEMENT directory=DATA_PUMP_DIR dumpfile=CourtCaseManagement.dmp logfile=backup.log
