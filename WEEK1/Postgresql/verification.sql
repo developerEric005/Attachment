@@ -1,0 +1,10 @@
+SELECT *
+FROM Judges;
+SELECT *
+FROM CourtRooms;
+SELECT *
+FROM Cases;
+SELECT *
+FROM Litigants;
+SELECT *
+FROM Hearings;
